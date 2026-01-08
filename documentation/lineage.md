@@ -148,10 +148,10 @@ Gold: DimDate (731 rows)
 
 ## Summary Table
 
-| Source | Bronze | Silver | Gold | Records |
-|--------|--------|--------|------|---------|
-| NYC TLC | raw_taxi_trips | cleaned_taxi_trips | FactTaxiDaily | ~4M → ~4M → ~200K |
-| World Bank | raw_gdp | cleaned_gdp | DimGDP | 65 → 65 → 65 |
-| ECB | raw_fx_rates | cleaned_fx_rates | DimFX | ~7K → ~7K → ~7K |
-| OpenAQ | (API) | (API) | DimZone + FactAirQualityDaily | ~50 locations |
-| Generated | - | - | DimDate | 731 |
+| Source | Bronze | Silver | Gold |
+|--------|--------|--------|------|
+| NYC TLC | raw_taxi_trips | cleaned_taxi_trips | FactTaxiDaily |
+| World Bank | raw_gdp | cleaned_gdp | DimGDP |
+| ECB | raw_fx_rates | cleaned_fx_rates | DimFX |
+| OpenAQ | (API) | (API) | DimZone + FactAirQualityDaily |
+| Generated | - | - | DimDate |
